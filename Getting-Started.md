@@ -3,7 +3,7 @@ Welcome! The team is designing the software on top of ROS (on Ubuntu) and using 
 2. Download and install ROS [http://wiki.ros.org/hydro/Installation/Ubuntu]. <br>
 3. Follow the beginner ROS tutorial [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials)<br>
 4. Brush up on c++ [http://www.cplusplus.com/doc/tutorial/](http://www.cplusplus.com/doc/tutorial/) <br>
-5. Create a github account and ask to be added to the repo.
+5. Create a github account and ask to be added to the repo. <br>
 6. Pull down this git repo (git clone https://github.com/bluesat/owr_software.git) and check it compiles. <br>
 
 ## Help, I'm new to coding
