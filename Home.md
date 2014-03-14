@@ -1,4 +1,7 @@
-Welcome to the owr_software wiki!
+Welcome to the owr_software wiki! The idea behind this wiki is to document what is happening in the team. Hopefully this makes it easier for new team members to get up to speed, keep track of the plan and share knowledge or information efficiently within the group.
+<p>
+Below the line put links to useful pages. When this gets messy we can reorganise but for now lets keep it simple.
+</p>
 
 ***
 
