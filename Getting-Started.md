@@ -13,3 +13,4 @@ Welcome! The team is designing the software on top of ROS (on Ubuntu) and using 
 ## Help, I don't know how to use git
 * A nice tutorial: http://try.github.io/levels/1/challenges/1
 * A technical explanation http://www.sbf5.com/~cduan/technical/git/
+* A visual guide to what git commands actually do! http://marklodato.github.io/visual-git-guide/index-en.html
