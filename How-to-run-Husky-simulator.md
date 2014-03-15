@@ -10,3 +10,5 @@ This should launch a two graphical viewers, one of them will show the robot.
 To make the robot move in a circle you run the following comand:
 `rostopic pub -r 1 /husky/cmd_vel geometry_msgs/Twist -- '[2.0, 0.0, 0.0]' '[0.0, 0.0, 1.8]'`
 This basic command lets you turn the robot and tell it how far to move. 
+To move in a straight line:
+`rostopic pub -r 1 /huskcmd_vel geometry_msgs/Twist -- '[1.0, 1.0, 1.0]' '[0.0, 0.0, 0.0]'`
