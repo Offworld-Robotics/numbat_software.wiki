@@ -6,6 +6,9 @@ Welcome! The team is designing the software on top of ROS (on Ubuntu) and using 
 5. Create a github account and ask to be added to the repo. <br>
 6. Pull down this git repo (git clone https://github.com/bluesat/owr_software.git) and check it compiles. <br>
 
+A helpful (visual!) slideshow about what ROS actually is: 
+http://courses.cs.washington.edu/courses/cse466/11au/calendar/ros_cc_1_intro-jrsedit.pdf
+
 ## Help, I'm new to coding
 * I've never written a line of code but I'm interested: Try http://learn.code.org or http://www.codecademy.com/tracks/python. They are for kids so it's a gentle and slightly silly intro to coding
 * I know a little code but nothing like c / c++: http://www.cprogramming.com/tutorial/lesson1.html
