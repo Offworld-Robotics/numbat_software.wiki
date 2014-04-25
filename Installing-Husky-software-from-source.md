@@ -1,4 +1,4 @@
-NOTE: This hasn't been tested on an actual Husky but the nodes run (and complain about not finding a Husky)
+NOTE: This hasn't been tested on an actual Husky but the nodes run (and complain about not finding a Husky). This is necessary for running the husky from the sabre lite since you can't apt-get install all its dependencies.
 
 1. Create a catkin workspace <br>
 `$ mkdir -p ~/catkin_sw/src` <br>
