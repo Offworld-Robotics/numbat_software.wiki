@@ -6,3 +6,7 @@ Link to spec sheet: http://www.farnell.com/datasheets/1753979.pdf
 </p>
 
 Connecting Husky to sabre lites: The linaro kernel for the board doesn't have the usbserial modules so it needs to be connected to husky by serial cable (male husky end, female sabre end). Use the serial port not labelled debug (/dev/ttymxc0). Make sure you own the port.
+
+Using the IMU: Is a virtual serial device (/dev/ttyACMO) so cannot be hot plugged.
+$ sudo apt-get install ros-hydro-microstrain-3dmgx2-imu
+$ rosrun microstrain_3dmgx2_imu imu_node _port:=/dev/ttyACM0
