@@ -4,3 +4,5 @@ We can test this out on some borrowed Sabre Lite boards. We should benchmark the
 </p><p>
 Link to spec sheet: http://www.farnell.com/datasheets/1753979.pdf
 </p>
+
+Connecting Husky to sabre lites: The linaro kernel for the board doesn't have the usbserial modules so it needs to be connected to husky by serial cable (male husky end, female sabre end). Use the serial port not labelled debug (/dev/ttymxc0). Make sure you own the port.
