@@ -4,7 +4,6 @@ You also need to run
 
 To make the robot move you need to run the following:
 `roslaunch husky_gazebo husky_empty_world.launch`
-`roslaunch husky_viz view_robot.launch`
 
 This should launch a two graphical viewers, one of them will show the robot.
 To make the robot move in a circle you run the following comand:
@@ -12,3 +11,9 @@ To make the robot move in a circle you run the following comand:
 This basic command lets you turn the robot and tell it how far to move. 
 To move in a straight line:
 `rostopic pub -r 1 /huskcmd_vel geometry_msgs/Twist -- '[1.0, 1.0, 1.0]' '[0.0, 0.0, 0.0]'`
+
+
+**Lidar**
+To add a lidar to the simulator copy the base.urdf.xacro from the root of the lidar folder in the git to the /opt/ros/hydro/share/husky_description/urdf folder (requires sudo). 
+Then run this:
+'roslaunch husky_gazebo husky_empty_world.launch'
