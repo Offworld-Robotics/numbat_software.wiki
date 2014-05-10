@@ -29,8 +29,8 @@
     while(ros::ok()) { //loop whilst ros is running
          
         //create a twist message type
-        // replace the **genericNames** with actual types and packages in the line below for concrete/actual use
-        //**msgPackage**::**msgType** **msgVariable**;
+        // replace the *genericNames* with actual types and packages in the line below for concrete/actual use
+        //*msgPackage*::*msgType* *msgVariable*;
         geometry_msgs::Twist msg;
         // Set msg values, the values will vary message to message
         msg.linear.x = 1.0;
@@ -45,7 +45,7 @@
         //indicate we are sending
         ROS_INFO("Sending\n"); 
         
-        //**topicName**.publish(**msgVariable**);        
+        //*topicName*.publish(*msgVariable*);        
         vel_pub.publish(msg);
 
         ros::spinOnce();
