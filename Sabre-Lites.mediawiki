@@ -5,6 +5,17 @@ We can test this out on some borrowed Sabre Lite boards. We should benchmark the
 Link to spec sheet: http://www.farnell.com/datasheets/1753979.pdf
 </p>
 
+Setting up the sd card image from scratch: http://boundarydevices.com/linaro-raring-images-4-1-0-kernels-mx6/<br>
+How to get the sd card partitioned correctly:<br>
+~/$ sudo umount /dev/sdc* <br>
+~/$ echo ',,83,*' | sudo sfdisk /dev/sdc<br>
+~/$ sudo partprobe<br>
+~/$ sudo mkfs.ext3 -L raring-dev /dev/sdc1<br>
+~/$ sudo partprobe<br>
+~/$ udisks --mount /dev/sdc1<br>
+~/$ sudo tar zxvf linaro-raring-server-20130926.tar.gz -C /media/raring/<br>
+~/$ sync && sudo umount /media/raring<br>
+
 Connecting Husky to sabre lites: The linaro kernel for the board doesn't have the usbserial modules so it needs to be connected to husky by serial cable (male husky end, female sabre end). Use the serial port not labelled debug (/dev/ttymxc0). Make sure you own the port.
 
 Using the IMU: Is a virtual serial device (/dev/ttyACMO) so cannot be hot plugged.
