@@ -6,6 +6,7 @@ Link to spec sheet: http://www.farnell.com/datasheets/1753979.pdf
 </p>
 
 Setting up the sd card image from scratch: http://boundarydevices.com/linaro-raring-images-4-1-0-kernels-mx6/<br>
+Updating Uboot to the correct version: http://boundarydevices.com/6q_bootscript/ <br>
 How to get the sd card partitioned correctly:<br>
 ~/$ sudo umount /dev/sdc* <br>
 ~/$ echo ',,83,*' | sudo sfdisk /dev/sdc<br>
