@@ -12,7 +12,7 @@ The first thing that needs doing is you need to start roscore on one of the netw
 ----
 
 
-** GPS**
+**  2. GPS**
 
 This should be run on whichever computer is handling gps, the different rosrun programs can be run on different devices if needed
 # In a terminal window change to the gps directory. 
@@ -41,7 +41,10 @@ TODO
 ----
 
 
-** 6. Control **
+** 5. Control **
 
 Has this been done for the new robot yet???! 
-#4. Le
+
+** 6. Servos **
+
+TODO
