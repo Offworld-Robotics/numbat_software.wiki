@@ -26,13 +26,18 @@ This should be run on whichever computer is handling gps, the different rosrun p
 
 
 ** 3. Vision**
+All these comands assume you have cded to the usb_cam directory and run catkin_make.  Then run source devel/setup.bash. See issue #20 if there are any problems.
 
-TODO
+Camera 1:
+# On the saber connected to camera1 run: rosrun usb_cam usb_cam_node _topicName:=cam1 _video_device:=/dev/video0 __name:=cam1 _framerate:=10 _image_height:=120 _image_width:=160
+# On the laptop run rosrun image_view image_view image:=/cam1/cam1 ~image_transport:=compressed
 
+Camera 2:
+# On the saber connected to camera1 run: rosrun usb_cam usb_cam_node _topicName:=cam2 _video_device:=/dev/video1 __name:=cam2 _framerate:=10 _image_height:=120 _image_width:=160
+# On the laptop run rosrun image_view image_view image:=/cam2/cam2 ~image_transport:=compressed
 
+In each instance you may need to run the 1st step as root (in which case you also need to run source devel/setup.bash as root)
 ----
-
-
 ** 4. Lidar**
 
 TODO
