@@ -6,7 +6,7 @@ This is a guide to what needs to be run to start the robot.
 
 ** 1. ROS**
 
-The first thing that needs doing is you need to start roscore on one of the networked computers (probably a sabre as they have Ethernet connection to the router). On the other computers you need to setup them up to connect to the machine running roscore. You will need to do this in every terminal window running a ros process (TODO: explain how to do this)
+The first thing that needs doing is you need to start roscore on one of the networked computers (probably a sabre as they have Ethernet connection to the router). On the other computers you need to setup them up to connect to the machine running roscore (on all non master machines run "export ROS_MASTER_URI=http://[IP]:11311") . You will need to do this in every terminal window running a ros process. 
 
 
 ----
@@ -39,8 +39,12 @@ Camera 2:
 In each instance you may need to run the 1st step as root (in which case you also need to run source devel/setup.bash as root)
 ----
 ** 4. Lidar**
-
-TODO
+depends: urd_node, ros point cloud library (pcl)
+more details: #2, #15 
+# run on the computer connected to the lidar "rosrun urg_node urg_node"
+# this will publish data on a /scan topic, to view run "rosrun rviz rviz" 
+# then in rviz  "Click add in the bottom left hand corner, select the from topic tab and choose the lazerscan option. In global settings (options on the left) change the fixed frame from map to the frame given by "rostopic echo /scan -n 1 --noarr". The laser scan should then be displayed."
+#to convert to point cloud data and run that, change to the the lidar directory in the git repo, run catkin_make and then "rosrun mapping converter" and it will publish pcl data on /scanConverted. (TODO: currently this reads in from the simulator not the lidar, /base_scan/scan on line 39 needs to be changed to /scan. If I can fix my virtualbox install I will do this)
 
 
 ----
@@ -51,5 +55,21 @@ TODO
 Has this been done for the new robot yet???! 
 
 ** 6. Servos **
+depends: ros_arbotix
 
-TODO
+To assign id number to servo
+# connect board with cable (make sure xbee is not installed)
+# run arbotix_terminal [device path, e.g. /dev/ttyUSB1] 
+# then run list, this will list the servos
+# run move [old ID] [new ID] to change the servo id
+
+To move servo:
+# connect serial cable
+# run: rosrun arbotix_python arbotix_driver _joints/aaa/id:=[id] where id is the value from "arbotix_terminal" then ls. (Should be 1)
+-run rostopic pub /aaa/command std_msgs/Float64 10
+The motor should rotate to that angle. 
+
+A few notes
+-You need to add your linux user to the dialout group to use serial ports.
+-The serial port may be USB1 (or USB2) instead of USB0 in which case you need to add _port:=/dev/ttyUSB1 to your rosrun comands, ros will remember this so if you have to change it back you need to do the same thing
+-If you want to do this programatically see my ROS 101 tutorial and make a publisher.
