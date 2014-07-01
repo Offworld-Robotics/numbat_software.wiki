@@ -34,13 +34,15 @@ Camera 1:
 
 Camera 2:
 # On the saber connected to camera1 run: rosrun usb_cam usb_cam_node _topicName:=cam2 _video_device:=/dev/video1 __name:=cam2 _framerate:=10 _image_height:=120 _image_width:=160
- if an error similar to 
- [ INFO] [1404193707.265774662]: Unable to open camera calibration file [/home/userName/.ros/camera_info/head_camera.yaml]
-[ WARN] [1404193707.265944231]: Camera calibration file /home/userName/.ros/camera_info/head_camera.yaml not found. appears in the terminal the node still outputs video correctly.  It seems this error can be ignored.
-
+ 
 # On the laptop run rosrun image_view image_view image:=/cam2/cam2 ~image_transport:=compressed
 
 In each instance you may need to run the 1st step as root (in which case you also need to run source devel/setup.bash as root)
+
+if an error similar to 
+ [ INFO] [1404193707.265774662]: Unable to open camera calibration file [/home/userName/.ros/camera_info/head_camera.yaml]
+[ WARN] [1404193707.265944231]: Camera calibration file /home/userName/.ros/camera_info/head_camera.yaml not found. appears in the terminal the node still outputs video correctly.  It seems this error can be ignored.
+
 
 ----
 ** 4. Lidar**
