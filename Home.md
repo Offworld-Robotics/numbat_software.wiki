@@ -25,6 +25,8 @@ May: University Rover Challenge<br>
 ### Tutorials
 * [[ROS 101 | ROS 101]]
 * [[Getting Started | Getting Started]]
+* [[MIT FUNdamentals mechanical guide | http://web.mit.edu/2.75/fundamentals/FUNdaMENTALs%20Book%20pdf/]]
+* [[How to build everything really fast | http://www.instructables.com/id/How-to-Build-your-Everything-Really-Really-Fast/]]
 
 ***
 ### Technical Docs
