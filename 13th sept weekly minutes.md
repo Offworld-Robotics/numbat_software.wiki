@@ -9,7 +9,7 @@ Elec:
 * Working on PWM for motor control
 
 Comp:
-* AFK
+* Diagrams added for overlay, otherwise same.
 
 Comms:
 * AFK
