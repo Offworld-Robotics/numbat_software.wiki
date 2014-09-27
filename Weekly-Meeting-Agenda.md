@@ -9,3 +9,5 @@ Normal format (aim 15 mins max):
 * [[23/8/14 | 23rd August 2014 Weekly Meeting ]]
 * [[30/8/14 | 30th august 2014 meeting minutes ]]
 * [[13/9/14 | 13th sept weekly minutes ]] 
+* [[20/9/14 | 20th September Weekly Meeting Minuets]]
+* [[27/9/14 | 27th September Weekly Meeting Minutes]]
