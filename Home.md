@@ -27,6 +27,7 @@ May: University Rover Challenge<br>
 * [[Getting Started | Getting Started]]
 * [[MIT FUNdamentals mechanical guide | http://web.mit.edu/2.75/fundamentals/FUNdaMENTALs%20Book%20pdf/]]
 * [[How to build everything really fast | http://www.instructables.com/id/How-to-Build-your-Everything-Really-Really-Fast/]]
+* [[How to trouble shoot segmentation fault at ros::init() | https://github.com/bluesat/owr_software/issues/48]]
 
 ***
 ### Technical Docs
