@@ -34,6 +34,7 @@ Teams are required to submit a Team Proposal no later than Friday, January 23, 2
 Review Teams are required to submit a Critical Design Review (CDR) Package no later than Friday, March 14, 2015. The CDR Package will focus on the overall system design, and progress to-date of the final system. The CDR Package will consist of both written and video components. While teams are not required to demonstrate any working systems/subsystems as part of the CDR package, such evidence will be considered by judges in the down-selection process. The CDR is a competitive milestone; CDR Packages will be judged against other teams’ submissions by the judges. Only teams who pass the CDR milestone will be invited to compete in the field.
 ***
 ### Tutorials
+* TODO: Start to finish guide on setting up our software on a new system
 * [[ROS 101 | ROS 101]]
 * [[Getting Started | Getting Started]]
 * [[MIT FUNdamentals mechanical guide | http://web.mit.edu/2.75/fundamentals/FUNdaMENTALs%20Book%20pdf/]]
