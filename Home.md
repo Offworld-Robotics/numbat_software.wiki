@@ -24,10 +24,7 @@ May: University Rover Challenge<br>
 ***
 
 ### Registration, Milestone Reviews and Down-Selections <br>
-* Declaration of Intent to Compete
-
-Teams are required to register and declare their intent to compete no later than Friday, December 5, 2014. No significant deliverables are required for this deadline, aside from team details requested via the URC web site.
-
+* **Declaration of Intent to Compete** DONE
 * Team Proposal 
 
 Teams are required to submit a Team Proposal no later than Friday, January 23, 2015. The Team Proposal is expected to focus on the team structure, resources, and project plan. Technical details regarding the rover are encouraged, but not required. Judges will be assessing each team's overall level of readiness to undertake the URC competition. Teams will be assessed on their own merits, not against other teams. Team Proposals may be submitted as early as December 5, 2014, and will be reviewed by judges on a rolling basis.
