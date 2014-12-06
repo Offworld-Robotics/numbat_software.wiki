@@ -23,15 +23,20 @@ May: University Rover Challenge<br>
 </p>
 ***
 
-### Registration, Milestone Reviews and Down-Selections <br>
+### Admin Tasks <br>
 * **Declaration of Intent to Compete** DONE
 * Team Proposal 
 
-Teams are required to submit a Team Proposal no later than Friday, January 23, 2015. The Team Proposal is expected to focus on the team structure, resources, and project plan. Technical details regarding the rover are encouraged, but not required. Judges will be assessing each team's overall level of readiness to undertake the URC competition. Teams will be assessed on their own merits, not against other teams. Team Proposals may be submitted as early as December 5, 2014, and will be reviewed by judges on a rolling basis.
+Teams are required to submit a Team Proposal no later than Friday, January 23, 2015.
 
 * Critical Design 
 
-Review Teams are required to submit a Critical Design Review (CDR) Package no later than Friday, March 14, 2015. The CDR Package will focus on the overall system design, and progress to-date of the final system. The CDR Package will consist of both written and video components. While teams are not required to demonstrate any working systems/subsystems as part of the CDR package, such evidence will be considered by judges in the down-selection process. The CDR is a competitive milestone; CDR Packages will be judged against other teams’ submissions by the judges. Only teams who pass the CDR milestone will be invited to compete in the field.
+Review Teams are required to submit a Critical Design Review (CDR) Package no later than Friday, March 14, 2015. 
+
+* Assigning personnel to go to competition 
+
+* Visa and travel planning
+
 ***
 ### Tutorials
 * TODO: Start to finish guide on setting up our software on a new system
