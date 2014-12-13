@@ -5,6 +5,8 @@ We have a weekly meeting at 11:30am.
 <p> <a href="https://drive.google.com/folderview?id=0B6hLdc3NHpICdzBERU9tTTBKTlk&usp=sharing">Shared Google Drive folder for team.</a></p>
 [[Weekly Meeting Agenda & Minutes| Weekly Meeting Agenda]]
 ***
+[[Nomination for team to travel to Utah || Team travel list to utah]]
+***
 
 ### The Plan <br>
 The current aim is to compete in the Mars Society's <a href="http://urc.marssociety.org/">University Rover Challenge</a>. The emphasis is on good engineering design and reliability. No point having a many featured hack that may or may not drive on the 3 days we need it to.
