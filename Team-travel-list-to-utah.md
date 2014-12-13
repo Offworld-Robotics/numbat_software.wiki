@@ -4,7 +4,7 @@ Traveling will be roughly 25 to 31 May.
 
 Peoples:
 * Nadav Cohen
-* 
+* Harry Day
 * 
 * 
 * 
