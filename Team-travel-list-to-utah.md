@@ -3,7 +3,7 @@ Comp is from 28 to 30 May.
 Traveling will be roughly 25 to 31 May.
 
 Peoples:
-* 
+* Nadav Cohen
 * 
 * 
 * 
