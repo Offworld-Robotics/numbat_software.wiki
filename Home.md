@@ -5,7 +5,7 @@ We have a weekly meeting at 11:30am.
 <p> <a href="https://drive.google.com/folderview?id=0B6hLdc3NHpICdzBERU9tTTBKTlk&usp=sharing">Shared Google Drive folder for team.</a></p>
 [[Weekly Meeting Agenda & Minutes| Weekly Meeting Agenda]]
 ***
-[[Nomination for team to travel to Utah || Team travel list to utah]]
+[[Nomination for team to travel to Utah | Team travel list to utah]]
 ***
 
 ### The Plan <br>
