@@ -23,6 +23,9 @@ March: Full test (final robot + logistic of suitcase and travel)<br>
 April: Testing & incremental improvements<br>
 May: University Rover Challenge<br>
 </p>
+<p>
+<a href="http://github.com/bluesat/owr_software/wiki/18th-December-Planning-Meeting">Planning Meeting Notes</a>
+</p>
 ***
 
 ### Admin Tasks <br>
