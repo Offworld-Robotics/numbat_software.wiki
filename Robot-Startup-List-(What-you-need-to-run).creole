@@ -8,6 +8,10 @@ This is a guide to what needs to be run to start the robot.
 
 The first thing that needs doing is you need to start roscore on one of the networked computers (probably a sabre as they have Ethernet connection to the router). On the other computers you need to setup them up to connect to the machine running roscore (on all non master machines run "export ROS_MASTER_URI=http://[IP]:11311") . You will need to do this in every terminal window running a ros process. 
 
+Warning: If messages aren't being received, do the following on EVERY terminal window/tab running a ros process
+
+export ROS_IP=[your ip]
+export ROS_HOST=[your ip]
 
 ----
 
