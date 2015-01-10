@@ -11,6 +11,7 @@ The first thing that needs doing is you need to start roscore on one of the netw
 Warning: If messages aren't being received, do the following on EVERY terminal window/tab running a ros process
 
 export ROS_IP=[your ip]
+
 export ROS_HOST=[your ip]
 
 ----
