@@ -35,3 +35,8 @@ Messages
 | float32       |  battery      |
 | float32       |  signal       |
 Possibly others
+
+
+Naming Conventions
+-----------------
+Our message and topic names are lower case separated with _ paths should start with owr_ and messages should be in the package owr_messages 
