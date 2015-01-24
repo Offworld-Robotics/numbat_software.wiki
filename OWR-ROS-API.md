@@ -2,13 +2,17 @@ This will be held in the rover/src/owr_messages folder in the repo, but the pack
 Topics
 -----------
 
-| What          |  Message               |   Topic           |
-|---------------|------------------------|-------------------|
-|Robot Direction|geometry_msg/Twist      |/owr/control/drive |
-|Camera Angle   |owr_message/camera_angle|/owr/control/camera|
-|Arm Actuators  |owr_messages/motors     | /owr/control/arm  |
+| What               |  Message                |   Topic           | Sent From       |
+|--------------------|-------------------------|-------------------|-----------------|
+|Robot Direction     |geometry_msgs/Twist      |/owr/control/drive |GUI              |
+|Camera Angle        |owr_message/camera_angle |/owr/control/camera|GUI              |
+|Arm Actuators       |owr_messages/motors      |/owr/control/arm   |Arm GUI          |
+|IMU                 |sensor_msgs/IMU          |/owr/status/imu    |IMU              |
+|Motor Positions, etc|sensor_msgs/JointState   |/owr/status/joints |Control Chip     |
+|Rover Status        |owr_messages/status      |/owr/status/status |Control Chip     |
+|GPS                 |sensor_msgs/NavSatFix    | TBC               |GPS or Intel Chip|
 
-
+TODO: Cameras, Soil Readings, Ultrasonic
 Messages
 -------------
 
@@ -25,4 +29,9 @@ Messages
 | float64       |  angle        |
 | Int32         |  motor_number |
 
-
+### owr_messages/status
+| Type          |  Name         |
+|---------------|---------------|
+| float32       |  battery      |
+| float32       |  signal       |
+Possibly others
