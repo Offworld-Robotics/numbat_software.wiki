@@ -10,7 +10,7 @@ Topics
 |IMU                 |sensor_msgs/IMU          |/owr/status/imu    |IMU              |
 |Motor Positions, etc|sensor_msgs/JointState   |/owr/status/joints |Control Chip     |
 |Rover Status        |owr_messages/status      |/owr/status/status |Control Chip     |
-|GPS                 |sensor_msgs/NavSatFix    | TBC               |GPS or Intel Chip|
+|GPS                 |sensor_msgs/NavSatFix    |/gps/fix           |GPS or Intel Chip|
 
 TODO: Cameras, Soil Readings, Ultrasonic
 Messages
