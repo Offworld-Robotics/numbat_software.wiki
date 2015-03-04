@@ -7,13 +7,15 @@ Welcome! The team is designing the software on top of ROS (on Ubuntu) and using 
 6. Pull down this git repo (git clone https://github.com/bluesat/owr_software.git). <br>
 
 If you would like to take a look at our GUI software:<br>
-7. Install freeglut.<br>
-8. Change to the current branch (git checkout origin/widgetGui)<br>
-9. Change directory to owr_software/gui/.<br>
-10. Run (catkin_make) to compile all the code.<br>
-11. Run (source devel/setup.bash) to setup the shell environment (this has to be done for every new shell if you want to run the apps).<br>
-12. Open another terminal or terminal tab and run (roscore). This allows ROS apps to start communicating.<br>
-13. Run (rosrun owr_gui glutgui) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
+7. Run (sudo apt-get install synaptic) to install synaptic, a package manager, if you don't have it installed yet.<br>
+8. Run synaptic (sudo synaptic) and input your password.<br>
+9. Using synaptic, search and install the packages named "freeglut", "libprotoc-dev", "protobuf-c-compiler", "protobuf-compiler", "python-protobuf".<br>
+10. Change to the current branch (git checkout origin/widgetGui)<br>
+11. Change directory to owr_software/gui/.<br>
+12. Run (catkin_make) to compile all the code. Note: there may be dependency errors which may prevent compilation from succeeding. If this is the case, please add the problem to the issue tracker.<br>
+13. Run (source devel/setup.bash) to setup the shell environment (this has to be done for every new shell if you want to run the apps).<br>
+14. Open another terminal or terminal tab and run (roscore). This allows ROS apps to start communicating.<br>
+15. Run (rosrun owr_gui glutgui) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
 
 A helpful (visual!) slideshow about what ROS actually is: 
 http://courses.cs.washington.edu/courses/cse466/11au/calendar/ros_cc_1_intro-jrsedit.pdf
