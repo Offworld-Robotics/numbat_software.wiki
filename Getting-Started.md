@@ -8,7 +8,7 @@ Welcome! The team is designing the software on top of ROS (on Ubuntu) and using 
 
 If you would like to take a look at our GUI software:<br>
 7. Run (sudo apt-get install synaptic) to install synaptic, a package manager, if you don't have it installed yet.<br>
-8. Run synaptic (sudo synaptic) and input your password.<br>
+8. Run synaptic (sudo synaptic).<br>
 9. Using synaptic, search and install the packages named "freeglut", "libprotoc-dev", "protobuf-c-compiler", "protobuf-compiler", "python-protobuf".<br>
 10. Change to the current branch (git checkout origin/widgetGui)<br>
 11. Change directory to owr_software/gui/.<br>
