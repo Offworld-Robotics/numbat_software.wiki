@@ -1,5 +1,5 @@
 Welcome! The team is designing the software on top of ROS (on Ubuntu) and using git for version control. Here are some steps to get started.<br>
-1. Get access to a Ubuntu system. If you haven't already got this options include dual booting [needs link] or using a virtual box [https://www.virtualbox.org/wiki/Downloads <-- this is the easier option].<br>
+1. Get access to a Ubuntu system. If you haven't already got this options include dual booting or using a virtual box [https://www.virtualbox.org/wiki/Downloads <-- this is the easier option].<br>
 2. Download and install ROS [http://wiki.ros.org/hydro/Installation/Ubuntu] or [http://wiki.ros.org/indigo/Installation/Ubuntu] depending on your version of Ubuntu. Make sure you install the FULL version. <br>
 3. Follow the beginner ROS tutorial [http://wiki.ros.org/ROS/Tutorials]. <br>
 4. Brush up on c++ [http://www.cplusplus.com/doc/tutorial/]. <br>
@@ -12,7 +12,7 @@ If you would like to take a look at our GUI software:<br>
 9. Using synaptic, search and install the packages named "freeglut", "libprotoc-dev", "protobuf-c-compiler", "protobuf-compiler", "python-protobuf".<br>
 10. Change to the current branch (git checkout origin/widgetGui)<br>
 11. Change directory to owr_software/gui/.<br>
-12. Run (catkin_make) to compile all the code. Note: there may be dependency errors which may prevent compilation from succeeding. If this is the case, please add the problem to the issue tracker.<br>
+12. Run (catkin_make) to compile all the code. Note: please make sure you have the packages in step 9 installed or dependency issues may occur during compilation.<br>
 13. Run (source devel/setup.bash) to setup the shell environment (this has to be done for every new shell if you want to run the apps).<br>
 14. Open another terminal or terminal tab and run (roscore). This allows ROS apps to start communicating.<br>
 15. Run (rosrun owr_gui glutgui) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
