@@ -15,7 +15,7 @@ If you would like to take a look at our GUI software:<br>
 12. Run (catkin_make) to compile all the code. Note: please make sure you have the packages in step 9 installed or dependency issues may occur during compilation.<br>
 13. Run (source devel/setup.bash) to setup the shell environment (this has to be done for every new shell if you want to run the apps).<br>
 14. Open another terminal or terminal tab and run (roscore). This allows ROS apps to start communicating.<br>
-15. Run (rosrun owr_gui glutgui) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
+15. Run (rosrun owr_gui navigation) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
 
 A helpful (visual!) slideshow about what ROS actually is: 
 http://courses.cs.washington.edu/courses/cse466/11au/calendar/ros_cc_1_intro-jrsedit.pdf
