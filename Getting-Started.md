@@ -13,8 +13,9 @@ If you would like to take a look at our GUI software:<br>
 10. Change to the current branch (git checkout origin/widgetGui)<br>
 11. Change directory to owr_software/gui/.<br>
 12. Run (catkin_make) to compile all the code. Note: please make sure you have the packages in step 9 installed or dependency issues may occur during compilation.<br>
-13. Run (source devel/setup.bash) to setup the shell environment (this has to be done for every new shell if you want to run the apps).<br>
-14. Open another terminal or terminal tab and run (roscore). This allows ROS apps to start communicating.<br>
+13. Run (source devel/setup.bash) to set up the shell environment (this has to be done for every new shell if you want to run the apps).<br>
+14. Open another terminal or tab and run (roscore). This allows ROS apps to start communicating.<br>
+14.5. (Optional) If you have a webcam, you connect it to your computer and use it to simulate the video feedback of the GUIs. If you are using a virtual machine, make sure you configure it to have the webcam properly connected to the guest machine (this is usually in "Removable Devices"). To check that it is connected properly, run (ls /dev/video0) and it should report back "/dev/video0". On a separate terminal or tab, run the commands (roscd gscam), (export GSCAM_CONFIG="v4l2src device=/dev/video0 ! video/x-raw-rgb,framerate=30/1,height=480,width=640 ! ffmpegcolorspace"), (rosrun gscam gscam). This should start ROS' video streaming program. Now go back to the terminal where the environment was already set up.
 15. Run (rosrun owr_gui navigation) to start the app used for guiding the rover, or run (rosrun owr_gui analysis) to start the app used for scientific analysis of a location.
 
 A helpful (visual!) slideshow about what ROS actually is: 
