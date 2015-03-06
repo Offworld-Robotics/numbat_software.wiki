@@ -44,7 +44,6 @@ Review Teams are required to submit a Critical Design Review (CDR) Package no la
 
 ***
 ### Tutorials
-* TODO: Start to finish guide on setting up our software on a new system
 * [[ROS 101 | ROS 101]]
 * [[Introduction to catkin | http://jbohren.com/articles/gentle-catkin-intro/ ]]
 * [[Getting Started | Getting Started]]
