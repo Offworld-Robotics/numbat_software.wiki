@@ -8,7 +8,7 @@ Password: bluetounge<br>
 Login: bluetounge<br>
 Password: bluetoung<br>
 
-ROUTER antenna:<br>
+Router antenna:<br>
 IP: 192.168.1.21<br>
 Name: bluerouter<br>
 SUBNET: 255.255.255.0<br>
