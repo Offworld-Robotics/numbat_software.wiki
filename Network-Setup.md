@@ -28,4 +28,6 @@ IP: 192.168.1.3
 
 Saber:
 -----------------
-IP: 192.168.1.15
+IP: 192.168.1.15<br>
+stfp/ssh username: steph<br>
+stfp/ssh password: " "<br>
