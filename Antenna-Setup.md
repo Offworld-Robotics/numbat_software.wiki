@@ -1,8 +1,9 @@
 Here's the info to setup the antenna on a computer:
 
-Network: bluetounge
-Security: WPA2-AES
-Password: bluetounge
+IP: 192.168.1.20<br>
+Network: bluetounge<br>
+Security: WPA2-AES<br>
+Password: bluetounge<br>
 
-Login: bluetounge
-Password: bluetoungue
+Login: bluetounge<br>
+Password: bluetoung<br>
