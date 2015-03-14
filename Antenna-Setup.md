@@ -11,5 +11,5 @@ Password: bluetoung<br>
 ROUTER:<br>
 IP: 192.168.1.1<br>
 DHCP on both wireless and LAN<br>
-Fallback IP address:: 192.168.10.1<br>
+Fallback IP address: 192.168.10.1<br>
 SUBNET: 255.255.255.0
