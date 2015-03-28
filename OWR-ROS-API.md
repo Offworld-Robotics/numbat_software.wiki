@@ -2,15 +2,16 @@ This will be held in the rover/src/owr_messages folder in the repo, but the pack
 Topics
 -----------
 
-| What               |  Message                |   Topic           | Sent From       |
-|--------------------|-------------------------|-------------------|-----------------|
-|Robot Direction     |geometry_msgs/Twist      |/owr/control/drive |GUI              |
-|Camera Angle        |owr_message/camera_angle |/owr/control/camera|GUI              |
-|Arm Actuators       |owr_messages/motors      |/owr/control/arm   |Arm GUI          |
-|IMU                 |sensor_msgs/IMU          |/owr/status/imu    |IMU              |
-|Motor Positions, etc|sensor_msgs/JointState   |/owr/status/joints |Control Chip     |
-|Rover Status        |owr_messages/status      |/owr/status/status |Control Chip     |
-|GPS                 |sensor_msgs/NavSatFix    |/gps/fix           |GPS or Intel Chip|
+| What               |  Message                |   Topic                 | Sent From       |
+|--------------------|-------------------------|-------------------------|-----------------|
+|Robot Direction     |geometry_msgs/Twist      |/owr/control/drive       |GUI              |
+|Camera Angle        |owr_message/camera_angle |/owr/control/camera      |GUI              |
+|Arm Actuators       |owr_messages/motors      |/owr/control/arm         |Arm GUI          |
+|IMU                 |sensor_msgs/IMU          |/owr/status/imu          |IMU              |
+|Motor Positions, etc|sensor_msgs/JointState   |/owr/status/joints       |Control Chip     |
+|Rover Status        |owr_messages/status      |/owr/status/status       |Control Chip     |
+|GPS                 |sensor_msgs/NavSatFix    |/gps/fix                 |GPS or Intel Chip|
+|Camera On/Off       |owr_messages/stream      |/owr/control/activateFeed|GUI (Both)       |
 
 TODO: Cameras, Soil Readings, Ultrasonic
 Messages
@@ -34,8 +35,15 @@ Messages
 |---------------|---------------|
 | float32       |  battery      |
 | float32       |  signal       |
-Possibly others
 
+
+### owr_messages/stream
+| Type          |  Name         | Notes                     |
+|---------------|---------------|---------------------------|
+| int32         |  stream       | coresponds to /dev/videoX |
+| bool          |  on           |                           |
+| int32         | height        | in px                     |
+| int32         | width         | in px                     |
 
 Naming Conventions
 -----------------
