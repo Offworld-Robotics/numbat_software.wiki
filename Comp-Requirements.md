@@ -1,5 +1,5 @@
 # GUI/Sensors
-* 5X Ultrasonic Sensors (1 arm, (1 front facing, 1 side facing)per bogey)
+* 5X Ultrasonic Sensors (1 arm, 2 front facing, 2 side facing)
 * 4X Camera
 * 1X Pitch,roll sensor
 * 1X Compas
