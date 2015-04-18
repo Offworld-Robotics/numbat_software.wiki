@@ -1,13 +1,17 @@
 # GUI/Sensors
-* #51, #28 GUI Cameras
-* #28, #29 GUI GPS
-* #58 Photo Stitching
-* #58 Store Site Data
-* #52 View Site Date (Live) 
-* #28 GUI Battery, signal, etc
-* #52 View Old Site Data
+* 5X Ultrasonic Sensors
+* 4X Camera
+* 1X Pitch,roll sensor
+* 1X Compas
+* 1X GPS
+* 1X Voltage on European Power Plug
+* Pressure or Grip Stregth Sensor for Claw
+* Motor Encoders
+* Servo Position
+* Soil Data (optional) ie Humidity, pH
 
 # Control
-* #58, possibly #29 Rotate Photo Camera
-* #29 + ROS Drive Robot
-
+* Drive, Motor Control
+* Arm Control
+* Claw Control
+* Deep Soil Sample Collection Tool (Needs specification) control
