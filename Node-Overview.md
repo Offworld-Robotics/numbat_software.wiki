@@ -1,0 +1,8 @@
+This page contains an overview of how all the computing parts of the project fit together.
+![Nodes Diagram](https://raw.githubusercontent.com/bluesat/owr_software/master/Documentation/nodes.jpeg)
+
+***
+### Key
+Blue dashed line - ROS Topic (information)
+Red line - ROS Topic (command)
+Purple Line - Hardware connection (E.g. serial BUS) 
