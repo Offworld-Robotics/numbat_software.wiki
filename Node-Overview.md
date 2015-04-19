@@ -1,5 +1,5 @@
 This page contains an overview of how all the computing parts of the project fit together.
-![Nodes Diagram](https://raw.githubusercontent.com/bluesat/owr_software/master/Documentation/nodes.jpeg)
+![Nodes Diagram](https://raw.githubusercontent.com/bluesat/owr_software/master/Documentation/nodes.jpeg)[(Full Sized Image)](https://raw.githubusercontent.com/bluesat/owr_software/master/Documentation/nodes.jpeg) [Dia File](https://github.com/bluesat/owr_software/blob/master/Documentation/nodes.dia)
 
 ***
 ### Key
