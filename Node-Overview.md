@@ -3,6 +3,17 @@ This page contains an overview of how all the computing parts of the project fit
 
 ***
 ### Key
-Blue dashed line - ROS Topic (information)
-Red line - ROS Topic (command)
-Purple Line - Hardware connection (E.g. serial BUS) 
+* Blue dashed line - ROS Topic (information)
+
+* Red line - ROS Topic (command)
+
+* Purple Line - Hardware connection (E.g. serial BUS) 
+
+* Dashed Box - ROS node provided by ROS
+
+* Double Lined Box - Hardware Component
+
+* Single Lined Box - OWR ROS Node
+
+***
+Note: The diagram is not yet complete, most ROS topic names, along with some nodes are missing
