@@ -26,7 +26,7 @@ Note: The diagram is not yet complete, most ROS topic names, along with some nod
 
 **ros_package**: owr_gui
 
-**issues**: [#28](https://github.com/bluesat/owr_software/issues/28) , #56(https://github.com/bluesat/owr_software/issues/56)
+**issues**: [#28](https://github.com/bluesat/owr_software/issues/28) , [#56](https://github.com/bluesat/owr_software/issues/56)
 
 **inputs**: 
 
