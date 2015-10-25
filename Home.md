@@ -1,3 +1,8 @@
+
+
+
+### **This wiki is depricated!! Please use confluence instead**
+--------------------------------------------------
 Welcome to the Off World Robotics wiki! The idea behind this wiki is to document what is happening in the team. Hopefully this makes it easier for new team members to get up to speed, keep track of the plan and share knowledge or information efficiently within the group.
 
 <p> <a href="https://drive.google.com/folderview?id=0B6hLdc3NHpICdzBERU9tTTBKTlk&usp=sharing">Shared Google Drive folder for team.</a></p>
